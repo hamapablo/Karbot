@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "c:\\Users\\lenovo\\Desktop\\karbot\\logs\\.6f48820fee864a1208ac8208c19a9707f1cfbe2c-audit.json",
+    "files": [
+        {
+            "date": 1772221044697,
+            "name": "c:\\Users\\lenovo\\Desktop\\karbot\\logs\\karbot-2026-02-27.log",
+            "hash": "83fdf1bf648994861b5b36a69c64b11ef26528682bb6dbbd758eef755e217581"
+        }
+    ],
+    "hashType": "sha256"
+}

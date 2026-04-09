@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\karox\\Desktop\\karbot\\logs\\.eb8d45869962737bcd9812497d3c4eed28faa8bf-audit.json",
+    "files": [
+        {
+            "date": 1772909250301,
+            "name": "C:\\Users\\karox\\Desktop\\karbot\\logs\\karbot-2026-03-07.log",
+            "hash": "1af4bad263f9f218b66e51e6eb8ae5016935e3a350cfdf0cce088bbdecca18fd"
+        },
+        {
+            "date": 1772917342353,
+            "name": "C:\\Users\\karox\\Desktop\\karbot\\logs\\karbot-2026-03-08.log",
+            "hash": "1b156db06fb1cb83b4c7fdfda03b3e63a7c8d96959655e4f7baeac285397f07c"
+        }
+    ],
+    "hashType": "sha256"
+}

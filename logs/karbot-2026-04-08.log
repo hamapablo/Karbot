@@ -1,0 +1,6 @@
+{"chatId":397903656,"command":"/register","level":"info","message":"User initiated registration","timestamp":"2026-04-08 02:14:16"}
+{"chatId":397903656,"level":"info","message":"User already registered","timestamp":"2026-04-08 02:14:16"}
+{"chatId":397903656,"level":"info","message":"Processing state step","step":"cv","timestamp":"2026-04-08 02:38:44"}
+{"chatId":397903656,"level":"info","message":"Processing state step","step":"cv","timestamp":"2026-04-08 02:38:46"}
+{"chatId":397903656,"level":"info","message":"Processing state step","step":"cv","timestamp":"2026-04-08 02:38:47"}
+{"chatId":397903656,"level":"info","message":"Processing state step","step":"cv","timestamp":"2026-04-08 02:40:07"}
